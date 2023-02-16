@@ -1,3 +1,4 @@
+Homework 1
 1. There are different interpretations of artificial intelligence in different contexts. Please elaborate on the artificial intelligence in your eyes.
 - Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems. AI includes expert systems, natural language processing, neutral networks, fuzzy logic, robotics.
 2. Artificial intelligence, machine learning and deep learning are three concepts often mentioned together. What is the relationship between them? What are the similarities and differences between the three terms?
