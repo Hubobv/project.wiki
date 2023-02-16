@@ -6,10 +6,15 @@ Homework 1
 2. Artificial intelligence, machine learning and deep learning are three concepts often mentioned together. What is the relationship between them? What are the similarities and differences between the three terms?
 
  - The relationship of Artificial intelligence, machine learning and deep learning:
+
 •	Artificial intelligence is ability of a machine to imitate intelligence human behavior
+
 •	Machine learning is application of AI that allows a system to automatically learn and improve from experience
+
 •	Deep learning is application of Machine learning that uses complex algorithms and deep neural nets to train a model
+
 - The differences between the three terms:
+
 Artificial intelligence is the concept of creating smart intelligence machines
 Machine learning is a subset of artificial intelligence that helps you build AI-driven applications.
 Deep learning is a subset of machine learning that uses vast volumes of data and complex algorithms to train a model
@@ -27,33 +32,54 @@ Ascend 910 is a high-integration SoC processor. In addition to the Da Vinci AI c
 
 NumPy:
 NumPy arrays require far less storage area than other Python lists, and they are faster and more convenient to use. You can manipulate the data in the matrix, transpose it, and reshape it with NumPy. All in all, NumPy is a great option to increase the performance of machine learning models without too much complex work required. 
+
 Here are some of the main features of NumPy: 
+
 •	High-performance N-dimensional array object.
+
 •	Shape manipulation.
+
 •	Data cleaning/manipulation.
+
 •	Statistical operations and linear algebra.
 
 SciPy is a free, open-source library that is based on NumPy. It is especially useful for large sets of data, being able to perform scientific and technical computing. SciPy also comes with embedded modules for array optimization and linear algebra, just like NumPy. 
 SciPy is one of the foundational Python libraries thanks to its role in scientific analysis and engineering. 
+
 Here are some of the main features of SciPy:
+
 •	User-friendly.
+
 •	Data visualization and manipulation.
+
 •	Scientific and technical analysis. 
+
 •	Computes large data sets. 
 
 Pandas: 
 The Pandas library offers a fast and efficient way to manage and explore data by providing Series and Data Frames, which represent data efficiently while also manipulating it in different ways. 
+
 Here are some of the main features Pandas:
+
 •	Indexing of data.
+
 •	Data alignment
+
 •	Merging/joining of datasets.
+
 •	Data manipulation and analysis. 
+
 TensorFlow:
 TensorFlow consists of an architecture and framework that are flexible, enabling it to run on various computational platforms like CPU and GPU. With that said, it performs best when operated on a tensor processing unit (TPU). The Python library is often used to implement [reinforcement learning] in ML and DL models, and you can directly visualize the machine learning models. 
+
 Here are some of the main features of TensorFlow: 
+
 •	Flexible architecture and framework.
+
 •	Runs on a variety of computational platforms. 
+
 •	Abstraction capabilities
+
 •	Manages deep neural networks. 
 
 5. Based on your current knowledge and understanding, please elaborate on the development trends of artificial intelligence in the future in your view.
